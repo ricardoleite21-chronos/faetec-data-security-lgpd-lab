@@ -1,0 +1,14 @@
+{
+  "migration_from": "1.0.0",
+  "migration_to": "1.1.0",
+  "preserved_key_and_accounts": true,
+  "counts": {
+    "students": 240,
+    "incidents": 1,
+    "rights_requests": 0,
+    "retention_reviews": 0,
+    "audit": 12
+  },
+  "audit_chain_valid": true,
+  "cli_checkpoint_valid": true
+}

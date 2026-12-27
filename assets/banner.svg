@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Data Privacy and Security Command Center">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#12243b"/><stop offset="1" stop-color="#173e50"/></linearGradient></defs>
+<rect width="1200" height="300" rx="22" fill="url(#g)"/>
+<g fill="none" stroke="#4ed9c8" stroke-width="2" opacity=".28"><path d="M880 0v82h130v70h190M1200 55h-109v45h-85M925 300v-90h155v-58"/><circle cx="880" cy="82" r="5" fill="#4ed9c8"/><circle cx="1080" cy="210" r="5" fill="#4ed9c8"/></g>
+<g transform="translate(990 61)"><path d="M70 0L134 21V78C134 118 99 143 70 159C41 143 6 118 6 78V21Z" fill="#1a5160" stroke="#56d5c4" stroke-width="4"/><rect x="43" y="64" width="54" height="45" rx="7" fill="#56d5c4"/><path d="M51 65V51a19 19 0 0 1 38 0v14" fill="none" stroke="#56d5c4" stroke-width="7"/><circle cx="70" cy="83" r="7" fill="#173e50"/><rect x="67" y="87" width="6" height="9" fill="#173e50"/></g>
+<text x="56" y="61" font-family="Arial,sans-serif" font-size="16" font-weight="bold" letter-spacing="3" fill="#56d5c4">FAETEC • PROJETO AUTORAL • 160H</text>
+<text x="52" y="130" font-family="Arial,sans-serif" font-size="50" font-weight="bold" fill="#f3f7fb">Data Privacy &amp; Security</text>
+<text x="54" y="186" font-family="Arial,sans-serif" font-size="42" font-weight="bold" fill="#e1f4f0">Command Center</text>
+<text x="56" y="246" font-family="Arial,sans-serif" font-size="20" fill="#bed3e4">Governança  •  Riscos  •  Segurança  •  Dados educacionais sintéticos</text>
+</svg>

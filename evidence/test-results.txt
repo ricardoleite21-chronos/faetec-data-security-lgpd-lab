@@ -1,0 +1,73 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_cli_backup (test_cli.CLITests.test_cli_backup) ... ok
+test_cli_init_and_credentials (test_cli.CLITests.test_cli_init_and_credentials) ... ok
+test_cli_invalid_chain (test_cli.CLITests.test_cli_invalid_chain) ... ok
+test_cli_scenario_checkpoint_verify (test_cli.CLITests.test_cli_scenario_checkpoint_verify) ... ok
+test_analyst_cannot_view_contacts (test_lab.LabTests.test_analyst_cannot_view_contacts) ... ok
+test_audit_denied_for_analyst (test_lab.LabTests.test_audit_denied_for_analyst) ... ok
+test_audit_internal_deletion_detected (test_lab.LabTests.test_audit_internal_deletion_detected) ... ok
+test_audit_tamper_detected (test_lab.LabTests.test_audit_tamper_detected) ... ok
+test_dashboard_render (test_lab.LabTests.test_dashboard_render) ... ok
+test_group_suppression (test_lab.LabTests.test_group_suppression) ... ok
+test_headers_and_purpose (test_lab.LabTests.test_headers_and_purpose) ... ok
+test_incident_denies_invalid_transition (test_lab.LabTests.test_incident_denies_invalid_transition) ... ok
+test_incident_lifecycle (test_lab.LabTests.test_incident_lifecycle) ... ok
+test_incident_payload_validated (test_lab.LabTests.test_incident_payload_validated) ... ok
+test_incident_roles (test_lab.LabTests.test_incident_roles) ... ok
+test_initialise_no_default_password_and_no_overwrite (test_lab.LabTests.test_initialise_no_default_password_and_no_overwrite) ... ok
+test_no_pii_in_audit (test_lab.LabTests.test_no_pii_in_audit) ... ok
+test_operator_masked_and_purpose (test_lab.LabTests.test_operator_masked_and_purpose) ... ok
+test_parameterised_query (test_lab.LabTests.test_parameterised_query) ... ok
+test_privacy_access_request (test_lab.LabTests.test_privacy_access_request) ... ok
+test_pseudonym_stable_separate_key (test_lab.LabTests.test_pseudonym_stable_separate_key) ... ok
+test_restore_preserves_data (test_lab.LabTests.test_restore_preserves_data) ... ok
+test_role_projection_minimised (test_lab.LabTests.test_role_projection_minimised) ... ok
+test_seed_idempotent (test_lab.LabTests.test_seed_idempotent) ... ok
+test_unauthenticated_denial (test_lab.LabTests.test_unauthenticated_denial) ... ok
+test_unknown_credentials_fail (test_lab.LabTests.test_unknown_credentials_fail) ... ok
+test_postgres_roundtrip (test_lab.PostgreSQLIntegration.test_postgres_roundtrip) ... ok
+test_415_instead_of_422 (test_v11.V11Tests.test_415_instead_of_422) ... ok
+test_auditor_ui_no_write_forms (test_v11.V11Tests.test_auditor_ui_no_write_forms) ... ok
+test_checkpoint_detects_tail_deletion (test_v11.V11Tests.test_checkpoint_detects_tail_deletion) ... ok
+test_checkpoint_immutable_write (test_v11.V11Tests.test_checkpoint_immutable_write) ... ok
+test_checkpoint_prefix_and_new_events (test_v11.V11Tests.test_checkpoint_prefix_and_new_events) ... ok
+test_checkpoint_signature (test_v11.V11Tests.test_checkpoint_signature) ... ok
+test_cross_site_403 (test_v11.V11Tests.test_cross_site_403) ... ok
+test_invalid_incident_audited (test_v11.V11Tests.test_invalid_incident_audited) ... ok
+test_invalid_payload_without_echo (test_v11.V11Tests.test_invalid_payload_without_echo) ... ok
+test_invalid_transition_audited (test_v11.V11Tests.test_invalid_transition_audited) ... ok
+test_not_found_audited (test_v11.V11Tests.test_not_found_audited) ... ok
+test_retention_auditor_readonly (test_v11.V11Tests.test_retention_auditor_readonly) ... ok
+test_retention_bad_cutoff_logged (test_v11.V11Tests.test_retention_bad_cutoff_logged) ... ok
+test_retention_workflow_no_delete (test_v11.V11Tests.test_retention_workflow_no_delete) ... ok
+test_rights_and_retention_ui (test_v11.V11Tests.test_rights_and_retention_ui) ... ok
+test_rights_invalid_subject (test_v11.V11Tests.test_rights_invalid_subject) ... ok
+test_rights_read_analyst_denied (test_v11.V11Tests.test_rights_read_analyst_denied) ... ok
+test_rights_workflow_and_pseudonym (test_v11.V11Tests.test_rights_workflow_and_pseudonym) ... ok
+test_ui_cross_origin (test_v11.V11Tests.test_ui_cross_origin) ... ok
+test_ui_incident_actual_form (test_v11.V11Tests.test_ui_incident_actual_form) ... ok
+test_ui_missing_token_denied (test_v11.V11Tests.test_ui_missing_token_denied) ... ok
+test_ui_role_denial (test_v11.V11Tests.test_ui_role_denial) ... ok
+test_ui_token_bound_to_role (test_v11.V11Tests.test_ui_token_bound_to_role) ... ok
+test_all_small_total_hidden (test_v12.V12Tests.test_all_small_total_hidden) ... ok
+test_catalogue_audit_every_role (test_v12.V12Tests.test_catalogue_audit_every_role) ... ok
+test_catalogue_dashboard_audited (test_v12.V12Tests.test_catalogue_dashboard_audited) ... ok
+test_complementary_24 (test_v12.V12Tests.test_complementary_24) ... ok
+test_empty_username_audited (test_v12.V12Tests.test_empty_username_audited) ... ok
+test_failed_password_without_secret (test_v12.V12Tests.test_failed_password_without_secret) ... ok
+test_invalid_base64_audited (test_v12.V12Tests.test_invalid_base64_audited) ... ok
+test_invalid_unicode_audited (test_v12.V12Tests.test_invalid_unicode_audited) ... ok
+test_missing_colon_audited (test_v12.V12Tests.test_missing_colon_audited) ... ok
+test_missing_header_audited (test_v12.V12Tests.test_missing_header_audited) ... ok
+test_no_suppression_240 (test_v12.V12Tests.test_no_suppression_240) ... ok
+test_one_group_total_hidden (test_v12.V12Tests.test_one_group_total_hidden) ... ok
+test_oversize_audited (test_v12.V12Tests.test_oversize_audited) ... ok
+test_partition_deterministic (test_v12.V12Tests.test_partition_deterministic) ... ok
+test_two_primary_no_extra (test_v12.V12Tests.test_two_primary_no_extra) ... ok
+test_wrong_scheme_audited (test_v12.V12Tests.test_wrong_scheme_audited) ... ok
+
+----------------------------------------------------------------------
+Ran 66 tests in 5.835s
+
+OK

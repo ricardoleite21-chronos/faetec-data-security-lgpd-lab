@@ -1,0 +1,10 @@
+{
+  "server": "PostgreSQL 16.2",
+  "driver": "psycopg 3.3.11",
+  "runtime": "isolated local binary process, loopback, disposable database",
+  "full_suite_tests_passed": 66,
+  "skipped": 0,
+  "roundtrip": "passed",
+  "coverage_with_branches_pct_rounded": 92,
+  "docker_executed": false
+}

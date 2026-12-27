@@ -1,0 +1,30 @@
+{
+  "scope": "offline synthetic SQLite snapshot",
+  "counts": {
+    "students": 240,
+    "incidents": 1,
+    "rights_requests": 1,
+    "retention_reviews": 1,
+    "audit": 138
+  },
+  "source_counts": {
+    "students": 240,
+    "incidents": 1,
+    "rights_requests": 1,
+    "retention_reviews": 1,
+    "audit": 138
+  },
+  "hash_chain_valid": true,
+  "row_comparison": {
+    "students": true,
+    "incidents": true,
+    "rights_requests": true,
+    "retention_reviews": true,
+    "audit": true
+  },
+  "sqlite_integrity_check": "ok",
+  "integrity_ok": true,
+  "elapsed_seconds": 0.0042,
+  "rpo_demo": "point-in-time local snapshot; no production RPO claim",
+  "rto_demo": "elapsed lab drill only; not a guaranteed service RTO"
+}

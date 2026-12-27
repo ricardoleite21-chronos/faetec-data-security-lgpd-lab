@@ -1,0 +1,9 @@
+{
+  "version": "1.69.0",
+  "mode": "Streamlit AppTest with real local FastAPI",
+  "metrics": 4,
+  "student_count": 240,
+  "dataframes": 2,
+  "exceptions": 0,
+  "errors": 0
+}

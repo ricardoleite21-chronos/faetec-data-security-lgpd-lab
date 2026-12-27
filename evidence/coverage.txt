@@ -1,0 +1,8 @@
+Name                      Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------
+privacy_lab/__init__.py       1      0      0      0   100%
+privacy_lab/__main__.py      70      3     22      3    93%   23-25, 47->exit, 48->exit
+privacy_lab/app.py          252     15     92     12    92%   39-40, 127->exit, 159, 162, 214->exit, 228, 229->exit, 239, 244, 249-250, 263, 266, 269-270, 273->exit, 280-281
+privacy_lab/core.py         289      6    108     31    91%   135->exit, 140->exit, 149->exit, 169->exit, 173->exit, 186->exit, 190->exit, 204->exit, 213->exit, 225->exit, 240->exit, 248->exit, 260->exit, 262->271, 264, 271->exit, 275->exit, 280->exit, 288, 298->exit, 300->306, 302, 306->exit, 313->exit, 329->exit, 332->exit, 334-335, 347->exit, 353->exit, 361
+---------------------------------------------------------------------
+TOTAL                       612     24    222     46    92%

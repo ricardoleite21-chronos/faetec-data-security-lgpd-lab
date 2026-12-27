@@ -1,0 +1,129 @@
+{
+  "version": "1.2.0",
+  "data": "synthetic",
+  "students": 240,
+  "health_http": 200,
+  "role_order": [
+    "analyst",
+    "operator",
+    "privacy",
+    "auditor"
+  ],
+  "role_matrix": [
+    {
+      "route": "/",
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "route": "/api/metrics",
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "route": "/api/catalog",
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "route": "/api/students",
+      "statuses": [
+        200,
+        403,
+        200,
+        403
+      ]
+    },
+    {
+      "route": "/api/contact/FICT-00001?reason=support",
+      "statuses": [
+        403,
+        200,
+        200,
+        403
+      ]
+    },
+    {
+      "route": "/api/contact/FICT-00001?reason=access_request",
+      "statuses": [
+        403,
+        403,
+        200,
+        403
+      ]
+    },
+    {
+      "route": "/api/incidents",
+      "statuses": [
+        403,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "route": "/api/audit",
+      "statuses": [
+        403,
+        403,
+        200,
+        200
+      ]
+    },
+    {
+      "route": "/api/rights",
+      "statuses": [
+        403,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "route": "/api/retention",
+      "statuses": [
+        403,
+        403,
+        200,
+        200
+      ]
+    }
+  ],
+  "role_checks_passed": 40,
+  "incident_final_status": "closed",
+  "rights_final_status": "closed",
+  "rights_outcome": "approved_simulation_no_record_change",
+  "retention_final_status": "closed",
+  "retention_candidates": 109,
+  "students_after_dry_run": 240,
+  "wrong_content_type_http": 415,
+  "invalid_incident_http": 400,
+  "invalid_csrf_http": 403,
+  "malformed_auth_http": 401,
+  "catalog_http": 200,
+  "parallel_requests_passed": 24,
+  "audit_events_checked": 126,
+  "malformed_auth_audited": true,
+  "catalog_audited": true,
+  "rejections_audited": true,
+  "dashboard_http": 200,
+  "checkpoint": {
+    "anchored_seq": 138,
+    "verified": true,
+    "tail_truncation_detected": true,
+    "reason": "audit truncated before checkpoint"
+  },
+  "backup_all_tables_identical": true
+}

@@ -1,0 +1,57 @@
+{
+  "scope": "synthetic dataset exclusively",
+  "student_count": 240,
+  "course_counts": [
+    {
+      "course": "Administração",
+      "count": 48
+    },
+    {
+      "course": "Design",
+      "count": 48
+    },
+    {
+      "course": "Informática",
+      "count": 48
+    },
+    {
+      "course": "Logística",
+      "count": 48
+    },
+    {
+      "course": "Redes",
+      "count": 48
+    }
+  ],
+  "unauthenticated_http": 401,
+  "analyst_projection_http": 200,
+  "projection_count": 240,
+  "analyst_denial_http": 403,
+  "operator_masked_http": 200,
+  "operator_email_masked": true,
+  "invalid_incident_http": 400,
+  "incident_create_http": 201,
+  "transitions": [
+    {
+      "state": "triaged",
+      "status_code": 200
+    },
+    {
+      "state": "contained",
+      "status_code": 200
+    },
+    {
+      "state": "resolved",
+      "status_code": 200
+    },
+    {
+      "state": "closed",
+      "status_code": 200
+    }
+  ],
+  "open_incidents_after": 0,
+  "denied_accesses": 2,
+  "audit_verified": true,
+  "audit_events_checked_at_query": 18,
+  "dashboard_http": 200
+}

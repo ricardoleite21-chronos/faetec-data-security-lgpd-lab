@@ -1,0 +1,7 @@
+{
+  "health_http": 200,
+  "dashboard_http": 200,
+  "role_checks_passed": 40,
+  "parallel_requests_passed": 24,
+  "version": "1.2.0"
+}

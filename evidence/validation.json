@@ -1,0 +1,22 @@
+{
+  "version": "1.2.0",
+  "python": "3.12.16",
+  "tests_passed": 66,
+  "tests_skipped": 0,
+  "coverage_combined_pct": 91.61,
+  "role_http_checks": 40,
+  "parallel_requests": 24,
+  "postgres": "16.2 local process, validated; not Docker",
+  "streamlit": "1.69.0 AppTest with real FastAPI, validated",
+  "dependency_audit": {
+    "packages": 16,
+    "known_vulnerabilities_reported": 0,
+    "scope": "Linux core only"
+  },
+  "dashboard": "HTTP server and forms validated",
+  "migration": "from V1.1 rows, key, accounts intact",
+  "certificate_sha256": "e576eb427a417282d2a88c5824f61b8e10710965f9a2abb5e262aca70ab95a15",
+  "windows_launcher": "static check, not executed",
+  "docker_compose": "YAML validated, not executed",
+  "github_actions": "configured, not executed"
+}

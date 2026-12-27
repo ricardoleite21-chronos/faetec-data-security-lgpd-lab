@@ -1,0 +1,21 @@
+{
+  "migration_from": "1.1.0",
+  "migration_to": "1.2.0",
+  "preserved_key_and_accounts": true,
+  "row_comparison": {
+    "students": true,
+    "incidents": true,
+    "rights_requests": true,
+    "retention_reviews": true,
+    "audit": true
+  },
+  "counts_before_new_events": {
+    "students": 240,
+    "incidents": 1,
+    "rights_requests": 1,
+    "retention_reviews": 1,
+    "audit": 26
+  },
+  "audit_chain_valid": true,
+  "v12_metrics_and_catalog_ok": true
+}
