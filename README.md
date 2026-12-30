@@ -7,8 +7,8 @@
 [![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20PostgreSQL-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-opcional-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Data](https://img.shields.io/badge/Data-100%25%20synthetic-0F766E)](docs/data-governance.md)
-[![Tests](https://img.shields.io/badge/Testes%20locais-66%20aprovados-218838)](evidence/test-results.txt)
-[![Coverage](https://img.shields.io/badge/Cobertura%20com%20branches-92%25-218838)](evidence/coverage.txt)
+[![Tests](https://img.shields.io/badge/Testes%20locais-76%20aprovados-218838)](evidence/validation-2026-12-30.txt)
+[![Coverage](https://img.shields.io/badge/Cobertura%20de%20instruções-100%25-218838)](evidence/validation-2026-12-30.txt)
 [![Postgres](https://img.shields.io/badge/PostgreSQL%2016.2-validado-336791?logo=postgresql)](evidence/postgres-check.json)
 [![Scope](https://img.shields.io/badge/Escopo-Laborat%C3%B3rio%20educacional-64748B)](docs/threat-model.md)
 [![Certificate](https://img.shields.io/badge/FAETEC-160%20horas-1D4ED8)](certificates/README.md)
@@ -156,8 +156,8 @@ O cenário simula acesso autorizado/negado, incidente, triagem, contenção, res
 
 | Validação | Resultado |
 |---|---|
-| Testes locais em Python 3.12 | **66 aprovados (sem skip, incluindo PostgreSQL)** |
-| Cobertura de linhas e branches | **92%** (coverage.py, backend/CLI) |
+| Testes locais em Python 3.12 | **76 aprovados (sem skip, incluindo PostgreSQL)** |
+| Cobertura de linhas e branches | **100% das instruções (612/612); 87,84% dos branches (195/222); 96,76% combinados** (coverage.py, backend/CLI) |
 | Auditoria de dependências | 16 dependências centrais Linux verificadas com pip-audit; nenhum aviso conhecido na consulta |
 | Supressão complementar | 24 estudantes fictícios: 1 grupo primário + 1 complementar, 15 linhas divulgáveis e total protegido |
 | Matriz HTTP de acesso | **40/40 verificações** |
@@ -166,18 +166,19 @@ O cenário simula acesso autorizado/negado, incidente, triagem, contenção, res
 | Checkpoint e restauração | truncamento detectado; conteúdo das cinco tabelas idêntico |
 | Integração PostgreSQL | **Aprovada em PostgreSQL 16.2** (processo local isolado, sem Docker) |
 | Dashboard e API FastAPI | testes HTTP integrados, formulários, CSRF, servidor localhost e controles por perfil |
-| Pipeline GitHub Actions | quatro jobs configurados (Linux/QA, Windows, PostgreSQL, Streamlit); execução remota depende do primeiro push |
+| Pipeline GitHub Actions | quatro jobs restaurados (Linux/QA, Windows, PostgreSQL, Streamlit); gate de 100% das instruções no job PostgreSQL; execução remota pendente |
 | Streamlit | AppTest com servidor FastAPI local: 4 métricas, 2 quadros, 0 exceções |
 | Docker e iniciador Windows | configuração/launcher verificados estaticamente; não executados neste ambiente |
 
-- [Saída dos testes](evidence/test-results.txt)
+- [Saída dos testes ](evidence/test-results.txt)
 - [Resultado do cenário e recuperação](evidence/demo-summary.json)
 - [Prévia estática do dashboard](evidence/dashboard-preview.html)
 - [Evidência de restauração](evidence/backup-drill.json)
 - [Smoke test do servidor localhost](evidence/serve-smoke.json)
 - [Evidência V1.2: UI, auditoria, titulares, retenção e checkpoint](evidence/v12-review.json)
 - [Supressão e equivalência SQL/API](evidence/disclosure-check.json)
-- [Cobertura de testes](evidence/coverage.txt)
+- [Cobertura histórica de testes](evidence/coverage.txt)
+- [Validação de 30/12/2026: 76 testes, PostgreSQL e Streamlit](evidence/validation-2026-12-30.txt)
 - [Auditoria de dependências centrais](evidence/dependency-audit.json)
 - [Integração PostgreSQL](evidence/postgres-check.json) e [Streamlit](evidence/streamlit-check.json)
 - [Prévia estática da interface operacional](evidence/operational-dashboard-preview.html)
