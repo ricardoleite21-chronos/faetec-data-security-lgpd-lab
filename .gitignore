@@ -1,0 +1,13 @@
+.runtime/
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite*
+.env
+*.key
+accounts.json
+.coverage
+.pytest_cache/
+
+.runtime-pg/
