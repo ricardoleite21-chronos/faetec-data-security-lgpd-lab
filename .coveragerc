@@ -1,0 +1,6 @@
+[run]
+branch = True
+source = privacy_lab
+[report]
+show_missing = True
+skip_covered = False
