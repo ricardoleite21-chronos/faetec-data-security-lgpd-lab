@@ -1,0 +1,17 @@
+Local verification — 30 December 2026
+Python 3.12.16 / coverage.py 7.18.1 / PostgreSQL 16.2 (UTF8, isolated disposable local database).
+Command: python -m coverage run -m unittest discover -s tests -v
+76 passed in 10.549s; no skips or errors.
+
+Name                      Stmts   Miss Branch BrPart  Cover
+----------------------------------------------------------
+privacy_lab/__init__.py       1      0      0      0   100%
+privacy_lab/__main__.py      70      0     22      2    98%
+privacy_lab/app.py          252      0     92      2    99%
+privacy_lab/core.py         289      0    108     23    94%
+----------------------------------------------------------
+TOTAL                       612      0    222     27    97%
+Statement coverage: 612/612 (100%). Branch coverage: 195/222 (87.84%). Combined: 807/834 (96.76%).
+Ten additional regression tests validate defensive API checks, invalid UI forms, rights/retention transitions, checkpoint errors and local CLI/factory.
+Streamlit 1.69.0 AppTest with real local FastAPI: 4 metrics, 240 synthetic students, 2 dataframes, 0 exceptions, 0 errors.
+No production data or external services accessed. Hosted GitHub Actions, Windows launcher and Docker execution pending.
